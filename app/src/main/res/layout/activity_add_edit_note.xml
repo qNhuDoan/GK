@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:hint="Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <!-- Description -->
+        <EditText
+            android:id="@+id/etDescription"
+            android:hint="Description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minLines="3"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <!-- Image URL -->
+        <EditText
+            android:id="@+id/etFileUrl"
+            android:hint="Image URL"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textUri"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edit_text_bg"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <!-- Image preview -->
+        <ImageView
+            android:id="@+id/ivPreview"
+            android:layout_width="match_parent"
+            android:layout_height="374dp"
+            android:layout_marginBottom="24dp"
+            android:background="#E0E0E0"
+            android:clipToOutline="true"
+            android:outlineProvider="background"
+            android:scaleType="centerCrop" />
+
+        <!-- Save button -->
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#6200EE"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/button_bg"/>
+    </LinearLayout>
+</ScrollView>
